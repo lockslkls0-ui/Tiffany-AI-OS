@@ -56,3 +56,14 @@ souverain, sans cloud et ultra-léger pour Linux.
 
 ---
 © 2026 **lockslkls0-ui** — *Tiffany AI-OS™*. Tous droits réservés. Logiciel propriétaire protégé (voir fichier `LICENSE`).
+
+---
+
+## 🔗 Autres projets de l'auteur (`lockslkls0-ui`)
+* **[Pi-Code-Pro](https://github.com)** — PWA de cryptographie visuelle et acoustique zéro-serveur (matrice 4 couleurs + audio 600–1800 Hz) avec défi CTF.
+* **[GTK-NC](https://github.com)** — *Grande Terre Kanaky Nouvelle-Calédonie* : jeu de survie sur carte réelle OpenStreetMap (Godot 3.5).
+* **[Sas-IA-Guard](https://github.com)** — Sas de sécurité et de contrôle pour agents IA sous Linux.
+* **[super-sas-watchdog](https://github.com)** — Moniteur système et watchdog haute sécurité pour Linux.
+* **[Radiographie-Visuelle-Projet](https://github.com)** — Outil d'analyse et de radiographie visuelle de projets logiciels.
+* **[labo-finance-alertes](https://github.com)** — Laboratoire d'analyse financière et alertes automatisées.
+* **[Caillou-Link-Pro](https://github.com)** — Plateforme de mise en relation professionnelle en Nouvelle-Calédonie.
